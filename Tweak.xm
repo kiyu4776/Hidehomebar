@@ -5,7 +5,7 @@
 
 @interface MTStaticColorPillView : UIView 
 @end
-
+// ホーム画面
 %hook MTLumaDodgePillView
 - (void) didMoveToWindow {
     %orig;
@@ -14,6 +14,7 @@
 
 %end
 
+// ロック画面
 %hook MTStaticColorPillView
 - (void) didMoveToWindow {
    %orig;

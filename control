@@ -1,0 +1,9 @@
+Package: com.main.kiyu4776.hide.homebar
+Name: 下の白いバーを非表示にする
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: 下の白いバーを非表示にする
+Maintainer: @kiyu4776
+Author: @kiyu4776
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
